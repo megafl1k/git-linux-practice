@@ -20,3 +20,10 @@ This repository is created to practice basic Git workflows and Linux tools.
 Example:
 - `scripts/disk_usage.sh` can print disk usage information
 - `scripts/cleanup_tmp.sh` demonstrates safe cleanup patterns
+
+## What I practiced
+- Creating a repository structure
+- Writing meaningful commit history
+- Using feature branches
+- Interactive rebase (fixing commit messages)
+- Merging changes into main (fast-forward)
