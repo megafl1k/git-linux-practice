@@ -2,13 +2,6 @@
 
 This repository is created to practice basic Git workflows and Linux tools.
 
-## What I practice here
-- Creating and managing Git repositories
-- Working with branches and merges
-- Resolving merge conflicts
-- Using .gitignore correctly
-- Writing simple Bash scripts
-
 ## Tools
 - Linux (Ubuntu)
 - Git
@@ -16,6 +9,7 @@ This repository is created to practice basic Git workflows and Linux tools.
 ## How to use
 - Notes are stored in `notes/`
 - Utility scripts are stored in `scripts/`
+- Scripts are examples; read them before running
 
 Example:
 - `scripts/disk_usage.sh` can print disk usage information
